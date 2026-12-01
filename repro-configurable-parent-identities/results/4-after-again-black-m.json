@@ -1,0 +1,31 @@
+{
+  "label": "4-after-again-black-m",
+  "path": "men/tops-men.html?color=49&size=168&product_list_limit=36",
+  "runs": 15,
+  "ttfb_ms_median": 323.5,
+  "ttfb_ms_min": 301.4,
+  "ttfb_ms_all": [
+    459.8,
+    387.2,
+    310.9,
+    313.4,
+    309.6,
+    322.4,
+    337.6,
+    363.6,
+    469.6,
+    309.0,
+    319.1,
+    301.4,
+    323.5,
+    382.8,
+    397.6
+  ],
+  "products_listed": 36,
+  "sql_queries": 461,
+  "sql_from_plugin": 36,
+  "plugin_tables": [
+    "catalog_product_super_link",
+    "catalog_product_website"
+  ]
+}

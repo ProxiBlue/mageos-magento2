@@ -1,0 +1,31 @@
+{
+  "label": "4-after-again-hoodies",
+  "path": "men/tops-men/hoodies-and-sweatshirts-men.html?product_list_limit=36",
+  "runs": 15,
+  "ttfb_ms_median": 158.0,
+  "ttfb_ms_min": 151.1,
+  "ttfb_ms_all": [
+    184.9,
+    189.1,
+    173.9,
+    164.6,
+    152.9,
+    155.9,
+    152.0,
+    151.1,
+    153.8,
+    157.5,
+    162.2,
+    179.0,
+    251.0,
+    158.0,
+    152.9
+  ],
+  "products_listed": 36,
+  "sql_queries": 153,
+  "sql_from_plugin": 36,
+  "plugin_tables": [
+    "catalog_product_super_link",
+    "catalog_product_website"
+  ]
+}

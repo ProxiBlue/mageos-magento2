@@ -1,0 +1,23 @@
+{
+  "label": "0-stock-hoodies",
+  "path": "men/tops-men/hoodies-and-sweatshirts-men.html?product_list_limit=36",
+  "runs": 10,
+  "ttfb_ms_median": 168.6,
+  "ttfb_ms_min": 161.0,
+  "ttfb_ms_all": [
+    183.0,
+    204.8,
+    216.9,
+    166.8,
+    170.5,
+    166.1,
+    161.0,
+    162.4,
+    162.9,
+    198.1
+  ],
+  "products_listed": 13,
+  "sql_queries": 167,
+  "sql_from_plugin": 0,
+  "plugin_tables": []
+}

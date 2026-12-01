@@ -1,0 +1,31 @@
+{
+  "label": "2-after-black-m",
+  "path": "men/tops-men.html?color=49&size=168&product_list_limit=36",
+  "runs": 15,
+  "ttfb_ms_median": 361.8,
+  "ttfb_ms_min": 307.5,
+  "ttfb_ms_all": [
+    408.0,
+    343.5,
+    329.1,
+    334.4,
+    416.7,
+    416.5,
+    407.9,
+    376.4,
+    307.5,
+    314.6,
+    405.0,
+    340.3,
+    317.9,
+    361.8,
+    453.3
+  ],
+  "products_listed": 36,
+  "sql_queries": 461,
+  "sql_from_plugin": 36,
+  "plugin_tables": [
+    "catalog_product_super_link",
+    "catalog_product_website"
+  ]
+}
